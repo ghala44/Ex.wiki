@@ -25,7 +25,8 @@ It is dividing something into small parts or distributing it among a group of th
 Example:
 8÷4 = 2
 
-## 
+## Calculator basics
+##### For more information, follow this video
 <div align="left">
 <a href="https://www.youtube.com/watch?v=4IJYDpatEj8">
 <img src="https://img.youtube.com/vi/4IJYDpatEj8/0.jpg"
