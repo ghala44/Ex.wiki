@@ -3,8 +3,8 @@
 2-[Task oriented documentation](https://github.com/ghala44/Ex/wiki/Task-oriented-documentation)
 
 
-|names   |numbers      |
+|numbers   |names      |
 | ---      | ---       |
-|غلا خالد    | 444007260  |
-|444003907|دنا محمد السيد  |
-|00000     |رهف         |
+|444003907|دنا محمد السيد   |
+|444006729|رهف         |
+|444007260|غلا خالد العتيبي   |
