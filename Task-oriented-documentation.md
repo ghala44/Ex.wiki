@@ -1,6 +1,6 @@
 ## Task oriented documentation
 
-Addition #
+# Addition 
 signified by the plus symbol +
 Is one of the four operations of arithmetic 
 It is a bandaging of two groups of things into one group
