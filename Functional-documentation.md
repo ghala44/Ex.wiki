@@ -8,7 +8,3 @@ A calculator that performs simple mathematical operations
 It consists of two parts, numbers and mathematical operations
 
 
-https://www.youtube.com/watch?v=4IJYDpatEj8
-
-
-For more information [contact me](mailto:s444007260@st.uqu.edu.sa)
