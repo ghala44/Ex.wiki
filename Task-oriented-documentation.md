@@ -26,7 +26,7 @@ Example:
 8÷4 = 2
 
 # Screen 
-## A list of numbers from which you must choose to complete calculations
+ A list of numbers from which you must choose to complete calculations
 
 ## Calculator basics
 ##### For more information, follow this video
