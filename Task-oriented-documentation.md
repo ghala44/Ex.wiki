@@ -24,3 +24,8 @@ Is one of the four operations of arithmetic
 It is dividing something into small parts or distributing it among a group of things. Division is then equal distribution
 Example:
 8÷4 = 2
+
+<div align="left">
+<a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+<img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg"
+style="width:100%;">
