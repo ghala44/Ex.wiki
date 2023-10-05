@@ -4,7 +4,5 @@
 
 |ghh|ghh|
 ----|---|
-fghj | [fun]()
+fghj | [fun](https://github.com/ghala44/Ex/wiki/Functional-documentation)
 
-[https://github.com/ghala44/Ex/blob/main/hasba.jpg]
-[]
