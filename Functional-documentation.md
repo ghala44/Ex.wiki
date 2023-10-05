@@ -3,7 +3,7 @@
 A calculator that performs simple mathematical operations
 
 
-![image](https://github.com/ghala44/Ex/blob/main/hasba.jpg)
+![fh6i7i7](https://github.com/ghala44/Ex/blob/main/hasba.jpg)
 
 It consists of two parts, numbers and mathematical operations
 
