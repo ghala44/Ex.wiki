@@ -2,9 +2,9 @@
 
 ## im try something
 
-|ghh|ghh|jkk|
-----|---|---|
-fghj |jk;|jkk|
+|ghh|ghh|
+----|---|
+fghj | [fun]()
 
 [https://github.com/ghala44/Ex/blob/main/hasba.jpg]
 []
